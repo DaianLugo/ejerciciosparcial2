@@ -4,7 +4,7 @@ from supabase import create_client, Client
 URL = "https://iwlobbhpntzsrifvgqws.supabase.co"
 KEY = "sb_publishable_bEfY90miApB2tQB59Ou5sQ_u4LC7r0w"
 
-supabase: Client = create_client (URL, KEY)
+supabase: Client = create_client(URL, KEY)
 
 print("--- SISTEMA DE REGISTRO DE USUARIOS ---")
 correo = input("Ingresa tu correo electronico: ")
@@ -12,7 +12,7 @@ contrasena = input("Crea una contraseña (minimo 6 caracteres): ")
 
 #2. Registro y envio automatico de verificación
 try:
-    respuesta= supabase.auth.sing_up({
+    respuesta= supabase.auth.sign_up({
     "email": correo,
     "password": contrasena
     })
